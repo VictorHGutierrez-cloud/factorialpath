@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Factorial Path · Sales Storytelling Kit</title>
+  <meta name="description" content="Interactive Factorial SMB storytelling, playbooks, and battle cards for US & Caribbean sales." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #15201c;
+      --paper: #f3efe6;
+      --card: #fffcf7;
+      --line: rgba(21,32,28,.1);
+      --muted: #5a655f;
+      --accent: #b93642;
+      --ops: #c4561f;
+      --people: #1a6b72;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Outfit", sans-serif;
+      background:
+        radial-gradient(ellipse 70% 40% at 0% 0%, #d9ebe6 0%, transparent 55%),
+        radial-gradient(ellipse 50% 35% at 100% 0%, #f1ddd0 0%, transparent 50%),
+        var(--paper);
+      color: var(--ink);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+    h1, h2 { font-family: "Fraunces", Georgia, serif; letter-spacing: -.02em; line-height: 1.15; }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 48px 20px 64px; }
+    .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ops); }
+    h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); margin: 10px 0 12px; max-width: 14ch; }
+    .lede { color: var(--muted); max-width: 46ch; font-size: 1.08rem; margin-bottom: 28px; }
+    .grid { display: grid; gap: 12px; }
+    a.card {
+      display: block; text-decoration: none; color: inherit;
+      background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+      padding: 18px 18px 16px; transition: transform .15s ease, border-color .15s ease;
+    }
+    a.card:hover { transform: translateY(-2px); border-color: rgba(185,54,66,.35); }
+    .tag {
+      display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .08em;
+      text-transform: uppercase; color: var(--people); margin-bottom: 8px;
+    }
+    .tag.hot { color: var(--accent); }
+    .tag.ops { color: var(--ops); }
+    a.card h2 { font-size: 1.25rem; margin-bottom: 6px; }
+    a.card p { font-size: 14px; color: var(--muted); }
+    footer { margin-top: 36px; font-size: 12px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <p class="eyebrow">Factorial Path · US &amp; Caribbean SMB</p>
+    <h1>Sell the lifecycle, not the menu</h1>
+    <p class="lede">
+      Interactive storytelling and battle cards to differentiate Factorial against HiBob and Personio — in English.
+    </p>
+
+    <div class="grid">
+      <a class="card" href="people-path-story.html">
+        <span class="tag hot">Start here · Demo</span>
+        <h2>The People Path</h2>
+        <p>Clickable employee lifecycle story (Attract → Close). Use this in live demos.</p>
+      </a>
+      <a class="card" href="factorial-us-caribbean-battlecards.html">
+        <span class="tag ops">Competitive</span>
+        <h2>US &amp; Caribbean battle cards</h2>
+        <p>vs HiBob &amp; Personio, niche talk tracks, scripts, and 20-minute demo paths.</p>
+      </a>
+      <a class="card" href="factorial-smb-playbook.html">
+        <span class="tag">Process</span>
+        <h2>SMB sales playbook</h2>
+        <p>Qualify fast, land bundles, objections, and weekly seller habits.</p>
+      </a>
+      <a class="card" href="factorial-sales-playbook.html">
+        <span class="tag">Skills</span>
+        <h2>MEDDPICC · SPIN · Bundling</h2>
+        <p>Framework coaching when deals get bigger. Keep SMB light; use this when needed.</p>
+      </a>
+      <a class="card" href="factorial-hr-mockup.html">
+        <span class="tag">Archive</span>
+        <h2>Early UI mockup</h2>
+        <p>First product-style mockup (prefer People Path for customer-facing story).</p>
+      </a>
+    </div>
+
+    <footer>
+      Built for Factorial SMB selling · Not an official Factorial product
+    </footer>
+  </div>
+</body>
+</html>
