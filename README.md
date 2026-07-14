@@ -1,10 +1,8 @@
 # Factorial Path
 
-Sales storytelling kit for Factorial SMB (US & Caribbean) — GitHub Pages.
+Sales storytelling + psychology training kit for Factorial SMB (US & Caribbean) — GitHub Pages.
 
 ## Live site
-
-After Pages is enabled on `main` / root:
 
 **https://victorhgutierrez-cloud.github.io/factorialpath/**
 
@@ -13,15 +11,21 @@ After Pages is enabled on `main` / root:
 | File | Purpose |
 |------|---------|
 | `index.html` | Hub |
+| `sales-psychology.html` | Interactive seller training (psychology) |
+| `sales-psychology.md` | Full English curriculum + sources |
 | `people-path-story.html` | Interactive lifecycle demo |
 | `factorial-us-caribbean-battlecards.html` | vs HiBob & Personio |
 | `factorial-smb-playbook.html` | SMB process |
 | `factorial-sales-playbook.html` | MEDDPICC / SPIN / bundling |
 | `factorial-hr-mockup.html` | Early UI mockup |
 
-## Local
+## Recommended seller path
 
-Open `index.html` in a browser, or from the repo folder:
+1. Study **Sales psychology**
+2. Practice **People Path**
+3. Open **Battle cards** before competitive calls
+
+## Local
 
 ```bash
 open index.html
